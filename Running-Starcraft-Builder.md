@@ -1,6 +1,3 @@
-# Welcome to the starcraftbuilder wiki!
-
-
 How to run Starcraft Builder. Windows users, download the Sc2Builder-Windows.zip from the releases page.
 
 * [https://github.com/StarkTemplar/starcraftbuilder/releases](https://github.com/StarkTemplar/starcraftbuilder/releases)
